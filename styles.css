@@ -1,0 +1,122 @@
+    :root {
+            --royal-blue: #0f172a;
+            --deep-navy: #020617;
+            --gold: #c5a059;
+            --gold-bright: #e2c27d;
+            --soft-white: #f8fafc;
+            --glass: rgba(255, 255, 255, 0.03);
+        }
+
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            background-color: var(--soft-white); 
+            color: var(--royal-blue); 
+            overflow-x: hidden; 
+        }
+
+        h1, h2, h3, .nav-logo { font-family: 'Cinzel', serif; letter-spacing: 2px; }
+
+        /* --- Custom Scrollbar --- */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--royal-blue); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+
+        /* --- Navbar Upgrade --- */
+        .premium-nav { 
+            background: rgba(15, 23, 42, 0.98); 
+            backdrop-filter: blur(15px);
+            border-bottom: 2px solid var(--gold); 
+            padding: 1rem 0; 
+            transition: all 0.4s ease;
+        }
+        .nav-logo { font-size: 2.2rem; color: var(--gold) !important; font-weight: 800; text-shadow: 0 0 10px rgba(197, 160, 89, 0.2); }
+        .nav-link { color: white !important; font-weight: 500; font-size: 0.9rem; letter-spacing: 1px; }
+        .nav-link:hover { color: var(--gold) !important; transform: translateY(-2px); }
+
+        /* --- Hero Parallax Section --- */
+        .hero-split {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(110deg, var(--royal-blue) 45%, rgba(15, 23, 42, 0.6) 100%), 
+                        url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+        .hero-text h1 { font-size: 5rem; line-height: 1.1; margin-bottom: 2rem; filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5)); }
+        .hero-text span { color: var(--gold); background: linear-gradient(to right, var(--gold), #fff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* --- Advanced Floating Search --- */
+        .search-container { margin-top: -120px; position: relative; z-index: 100; padding: 0 15px; }
+        .search-bar-v3 {
+            background: white; 
+            border-radius: 30px; 
+            padding: 40px;
+            box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            border-top: 5px solid var(--gold);
+        }
+        .search-group { padding: 0 20px; border-right: 1px solid #edf2f7; }
+        .search-group:last-child { border-right: none; }
+        .search-group label { font-size: 0.7rem; font-weight: 800; color: var(--gold); text-transform: uppercase; margin-bottom: 8px; display: block; }
+        .search-group select, .search-group input { border: none; font-weight: 700; width: 100%; outline: none; font-size: 1.1rem; color: var(--royal-blue); }
+
+        /* --- Profile Cards Excellence --- */
+        .profile-card {
+            background: white; border-radius: 30px; overflow: hidden;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid #f1f5f9; position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+        .profile-card:hover { transform: translateY(-20px); box-shadow: 0 50px 80px -20px rgba(15, 23, 42, 0.2); }
+        
+        .img-container { height: 450px; overflow: hidden; position: relative; }
+        .img-container img { width: 100%; height: 100%; object-fit: cover; transition: 1s ease; }
+        .profile-card:hover img { transform: scale(1.15); }
+        
+        .img-overlay {
+            position: absolute; bottom: 0; width: 100%; height: 50%;
+            background: linear-gradient(0deg, var(--royal-blue) 0%, transparent 100%);
+            display: flex; align-items: flex-end; padding: 30px;
+        }
+
+        .status-badge {
+            position: absolute; top: 25px; left: 25px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 6px 18px; border-radius: 50px;
+            font-size: 0.75rem; font-weight: 800; color: var(--royal-blue);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            backdrop-filter: blur(5px);
+        }
+
+        /* --- Premium Pricing Sections --- */
+        .premium-card {
+            border-radius: 40px; border: 1px solid #e2e8f0;
+            padding: 50px 40px; transition: 0.5s; background: white;
+            position: relative;
+        }
+        .premium-card.featured {
+            background: var(--royal-blue); color: white;
+            border: 2px solid var(--gold); transform: scale(1.08);
+            box-shadow: 0 40px 70px rgba(15, 23, 42, 0.4);
+            z-index: 2;
+        }
+        .premium-card.featured li { border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 12px; }
+
+        /* --- Buttons --- */
+        .btn-gold { 
+            background: linear-gradient(135deg, var(--gold) 0%, #a38445 100%);
+            color: white; border-radius: 50px; padding: 18px 45px;
+            font-weight: 700; border: none; text-transform: uppercase;
+            letter-spacing: 2px; transition: 0.4s; font-size: 0.85rem;
+        }
+        .btn-gold:hover { transform: scale(1.05) translateY(-3px); box-shadow: 0 20px 40px rgba(197, 160, 89, 0.4); color: white; }
+
+        /* --- Footer --- */
+        footer { background: var(--deep-navy); color: white; padding: 100px 0 50px; }
+        .footer-logo { font-size: 3rem; color: var(--gold); margin-bottom: 30px; letter-spacing: 4px; }
+        .social-link { height: 50px; width: 50px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255,255,255,0.05); color: white; transition: 0.3s; margin: 0 10px; text-decoration: none; }
+        .social-link:hover { background: var(--gold); color: var(--royal-blue); transform: translateY(-5px); }
